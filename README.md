@@ -1,4 +1,4 @@
-# EdgeFleet.AI – Cricket Activity Tagging
+Cricket Activity Tagging
 
 THis pipeline takes broadcast cricket footage and produces processed MP4s with:
 
